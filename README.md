@@ -20,10 +20,25 @@ I'm a DevOps and Cloud enthusiast focused on building hands-on projects using mo
 
 ## 🚀 Featured Project
 
-### Java Maven CI/CD Deployment on AWS
+### ☁️ Java Maven CI/CD Deployment on AWS
 
-End-to-end DevOps project implementing:
+Built an end-to-end DevOps CI/CD workflow for a Java Maven web application.
 
-GitHub → Jenkins → Maven → Docker → Ansible → Kubernetes (Amazon EKS) → AWS Load Balancer
+**Architecture:**
 
-**Technologies:** AWS, Jenkins, Maven, Docker, Ansible, Kubernetes, Amazon EKS, Git & GitHub
+`Developer → GitHub → Jenkins → Maven → Docker → Ansible → Kubernetes (Amazon EKS) → AWS Load Balancer → User`
+
+**Key Implementations:**
+
+- Automated application builds using Jenkins and Maven
+- Containerized the Java application using Docker
+- Automated Docker and Kubernetes operations using Ansible
+- Deployed containerized workloads to Amazon EKS
+- Configured Kubernetes Deployments, replicas and Services
+- Exposed the application using an AWS Load Balancer
+- Maintained Jenkins, Ansible and Kubernetes configurations as code
+
+**Tech Stack:**  
+`AWS` `Jenkins` `Maven` `Docker` `Ansible` `Kubernetes` `Amazon EKS` `Git` `GitHub`
+
+### 🔗 [View Project Repository](https://github.com/Ritik2235/java-maven-sample-war)
