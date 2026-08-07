@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi 👋, I'm Ritik Kumar Kashyap
 
-<!--
-**Ritik2235/Ritik2235** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### DevOps & Cloud Enthusiast | AWS | CI/CD | Kubernetes
 
-Here are some ideas to get you started:
+I'm a DevOps and Cloud enthusiast focused on building hands-on projects using modern DevOps tools and AWS cloud services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building **DevOps & Cloud projects**
+- ☁️ Working with **AWS and Cloud Infrastructure**
+- 🚀 Learning and implementing **CI/CD & Infrastructure Automation**
+- 🐳 Hands-on with **Docker & Kubernetes**
+- ⚙️ Automating deployments using **Jenkins & Ansible**
+- 🌱 Currently expanding my skills in **Terraform and AWS**
+- 💼 Open to **DevOps / Cloud Engineer opportunities**
+
+## 🛠️ Tech Stack
+
+AWS • Linux • Git • GitHub • Jenkins • Maven • Docker • Ansible • Kubernetes • Terraform
+
+## 🚀 Featured Project
+
+### Java Maven CI/CD Deployment on AWS
+
+End-to-end DevOps project implementing:
+
+GitHub → Jenkins → Maven → Docker → Ansible → Kubernetes (Amazon EKS) → AWS Load Balancer
+
+**Technologies:** AWS, Jenkins, Maven, Docker, Ansible, Kubernetes, Amazon EKS, Git & GitHub
