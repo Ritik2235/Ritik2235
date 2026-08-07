@@ -51,3 +51,10 @@ Built an end-to-end DevOps CI/CD workflow for a Java Maven web application.
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritik2235&layout=compact&hide_border=true" alt="Most Used Languages" />
 </p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ritik2235&show_icons=true&hide_border=true" alt="Ritik's GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritik2235&layout=compact&hide_border=true" alt="Most Used Languages" />
+</p>
