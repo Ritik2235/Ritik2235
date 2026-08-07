@@ -14,7 +14,9 @@ I'm a DevOps and Cloud enthusiast focused on building hands-on projects using mo
 
 ## 🛠️ Tech Stack
 
-AWS • Linux • Git • GitHub • Jenkins • Maven • Docker • Ansible • Kubernetes • Terraform
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,linux,git,github,jenkins,maven,docker,ansible,kubernetes,terraform" />
+</p>
 
 ## 🚀 Featured Project
 
